@@ -86,7 +86,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
         + 'served value above it. PARTIAL: the target-bounds half has nothing to check against — Duel declares no minimum or '
         + 'maximum cash-out target in the package (declaration unknowns), so "every target within the declared min/max" is '
         + 'unestablished. Payout cap: Duel cashes out every bet at 9,999.999× at most, whatever target is set ('
-        + 'Duel\'s statement as relayed by Mike in Slack on 21 October 2026: auto cash-out at 9999.999x; no captured bet reached it); that caps the payout, not the served crash point (round 831375 was served 13,664.99×, '
+        + 'Duel\'s statement to ProvablyFair.org on 21 October 2026: auto cash-out at 9999.999x; no captured bet reached it); that caps the payout, not the served crash point (round 831375 was served 13,664.99×, '
         + 'its captured bet having cashed out at 2×). The RTP table (CRASH-19) applies it' },
     { id: 'CRASH-24', coverage: 'full',
       note: 'HASH-MATCHED AND EXECUTED, two player verifiers (ported from Duel Dice 2026-09-26). (1) DOCS SITE: VerifyBets '
@@ -186,7 +186,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
       note: 'the per-target effective edge over the same 9,999,900-point grid, both sides of the claimed 0.1 %, exact; '
         + 'the distribution RTP only — settlement and the Zero Edge rakeback are stated separately in MANIFEST Money Model '
         + '(the full amount × cashout credited on the 3 wins looked up, DL-1). Since 21 Oct 2026 the RTP table applies '
-        + 'Duel\'s auto-cash-out cap (every bet cashes out at 9,999.999× at most, Duel\'s statement as relayed by Mike in Slack on 21 October 2026: auto cash-out at 9999.999x; no captured bet reached it): every '
+        + 'Duel\'s auto-cash-out cap (every bet cashes out at 9,999.999× at most, Duel\'s statement to ProvablyFair.org on 21 October 2026: auto cash-out at 9999.999x; no captured bet reached it): every '
         + 'target from 10,000.00× up is scored at Duel\'s stated cap, RTP 99.899936 %, so the table covers every target a player can set; '
         + 'the lowest RTP of any target is 99.899768 % (9,999.05×)' },
   ] },
@@ -201,7 +201,7 @@ export const STEP_CLAIMS: Record<number, StepClaims> = {
   18: { claims: [{ id: 'CRASH-22', coverage: 'full',
     note: 'the 1,100 live rounds\' recomputed leading uint32 values are fitted to uniform (χ², 20 bins) and tested for serial '
       + 'dependence in capture order (lag-1 z, runs); a deviation turns the step to INFO — informational (profile policy '
-      + 'INFORMATIONAL, Mike 2026-09-29): reported, never counted as a flag, never a FAIL, verdict unchanged. Probed as an '
+      + 'INFORMATIONAL, adopted 2026-09-29): reported, never counted as a flag, never a FAIL, verdict unchanged. Probed as an '
       + 'INFO (M18: the sample sorted before the test)' }] },
 };
 
@@ -243,7 +243,7 @@ export const PACKAGE_CHECKS: Array<{ id: string; artifact: string; coverage: Cov
       + '(framework games/crash/ALGORITHM.md, SHA-256 d487ca48…), by an implementer who never opened Duel\'s code; Duel\'s '
       + 'published Verify-tab code is run as a second check, not used as the source. Through v1.1.0 src/rng.ts was a port '
       + 'of that code and cited 10 of its lines (OPERATOR_SOURCE_CITES); the port and the citation table are gone. Duel\'s own '
-      + 'Crash Verify-tab code, pasted by Paulo from duel.com Verify tab 2026-09-26, is vendored verbatim at '
+      + 'Crash Verify-tab code, pasted by the auditor from duel.com Verify tab 2026-09-26, is vendored verbatim at '
       + 'evidence/verify-tab/duel-verify-tab-crash-2026-09-26.js (E16, SHA-256 c699cd54…, never edited) and pinned with its runner in '
       + 'src/operator-verifier.ts. The asserts: (1) "unit tests reproduce at least one captured round … against the operator\'s '
       + 'published algorithm" — the Second check block in tests/crash/crashTests.ts EXECUTES the pinned file with only its two "User '

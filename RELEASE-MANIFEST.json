@@ -2,7 +2,7 @@
   "auditId": "PF-2026-DL05",
   "game": "crash",
   "casino": "duel",
-  "release": "v1.2.3",
+  "release": "v1.2.4",
   "framework": "1.1",
   "simulation": {
     "seeding": "pinned",
@@ -28,8 +28,8 @@
     "outputs/drand-api-verification.json": "6de7a635b429b9412de25999e1501a3ad8209a23cbdd0830ea89656df3c48d1c",
     "outputs/simulation-results.json": "d78d38a7e2e98da89dd0781bfd03dba459049d0ebcf94e1614c9b48afff9d555",
     "outputs/rtp-convergence.html": "ea242a6bf421341beb0096f37edfaa962e5b377cb3090a3600d9cb10380e261b",
-    "outputs/verification-results.json": "2ded53b275fe2086324a8d4b6583d16927d906f71e141e527bb578010252c504",
-    "outputs/rtp-claim-table.json": "a80f359c34cd0dab42ea1ecef8ce3f3eebae8b4dfc1e49d95ead8059fea20ca1"
+    "outputs/verification-results.json": "b4cbae1036268d6bb1c3b596eb5eb02a653f0b394501c22da8e16be7f2569fd8",
+    "outputs/rtp-claim-table.json": "76cfd7a4c145f77f80f39971797918f31ee570670f13c2f11f357eebda8c6f4b"
   },
   "verdict": "PROVABLY FAIR — Full Pass",
   "scored": {
@@ -49,7 +49,7 @@
     "stage": "production",
     "qualifier": null
   },
-  "supersedes": "v1.2.2",
+  "supersedes": "v1.2.3",
   "signature": "SHA256:gEujiJm2pRyq7lQsfYQfQ1r97H/J7GdaKHbOW8GtikY",
   "falsifiability": {
     "registry": "tests/mutations.json",

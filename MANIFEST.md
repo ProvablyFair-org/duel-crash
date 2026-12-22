@@ -1,8 +1,8 @@
 # Duel Crash — Consolidated Audit Overview
 
-**Audit ID:** PF-2026-DL05 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.3` · **Framework:** 1.1
+**Audit ID:** PF-2026-DL05 · **Auditor:** ProvablyFair.org · **Release:** `v1.2.4` · **Framework:** 1.1
 
-Audit date: April 2026. Dataset of record: **1,100 rounds** captured from `2026-04-14T20:17:12.676Z` to `2026-04-15T14:21:25.365Z`. Original publication: 4 June 2026 (public commit `f97d5b8`). The public `v1.0.0` tag, set on 17 September 2026, points at commit `7350abd` of 14 September 2026: that publication plus one commit ([Release history](#release-history)). Audit report: https://audit.provablyfair.org/casino/duel/games/crash/overview. This overview consolidates the package documentation as of 4 October 2026. The machine-readable release identity is in [RELEASE-MANIFEST.json](RELEASE-MANIFEST.json), which is v1.2.3's; each earlier release's signed release identity is in the `RELEASE-MANIFEST.json` at that release's tag.
+Audit date: April 2026. Dataset of record: **1,100 rounds** captured from `2026-04-14T20:17:12.676Z` to `2026-04-15T14:21:25.365Z`. Original publication: 4 June 2026 (public commit `f97d5b8`). The public `v1.0.0` tag, set on 17 September 2026, points at commit `7350abd` of 14 September 2026: that publication plus one commit ([Release history](#release-history)). Audit report: https://audit.provablyfair.org/casino/duel/games/crash/overview. This overview consolidates the package documentation as of 4 October 2026. The machine-readable release identity is in [RELEASE-MANIFEST.json](RELEASE-MANIFEST.json), which is v1.2.4's; each earlier release's signed release identity is in the `RELEASE-MANIFEST.json` at that release's tag.
 
 ## Conclusion and scope
 
@@ -464,6 +464,7 @@ The HMAC-SHA256 implementation (hex key decoding), the commitment-per-round desi
 | `v1.2.1` | Errata: adds `.gitattributes` (`* -text`) so a Windows git clone keeps every file byte-identical; no audit content changed. | unchanged |
 | `v1.2.2` | Errata: the drand quicknet genesis time 1692803367 is written as 2023-08-23T15:09:27Z, in the drand parameter table above and in a source comment in `src/verify-drand-timing.js`; it read 2023-08-23T12:02:47Z, which is not that Unix time. The value 1692803367 used by the code was right; no scored step, figure or verdict changed. | unchanged |
 | `v1.2.3` | Wording errata: internal references removed; no change to data, code paths or results. `src/rtp-claim.ts` is the framework rule as it now stands, its 1.2.0 comment reworded (SHA-256 `cf9117d8…a93c`). | unchanged |
+| `v1.2.4` | Wording errata: internal references removed from text the code writes into `outputs/verification-results.json`, which is re-emitted. `outputs/rtp-claim-table.json` is rewritten and re-pinned for the same reason (one text field, `settingSpace`), and a comment in our runner `verifier-parity/operator/run-operator-verifier.cjs` is reworded and the runner re-pinned. No figure, step status or verdict changed. | unchanged |
 
 ### v1.1.0 — what changed
 

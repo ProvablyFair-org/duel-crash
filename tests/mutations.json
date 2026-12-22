@@ -190,7 +190,7 @@
     "repin": [
       {
         "file": "src/operator-verifier.ts",
-        "find": "1d29adf63a96ee038af7314efe0173590a0dadceda66633bb6b9948253ff22e0",
+        "find": "a6eaf638684ec6a7050683a9c319550a09a6fd0c952dcd4e4f3a47f707cddd1e",
         "hashOf": "verifier-parity/operator/run-operator-verifier.cjs"
       }
     ]

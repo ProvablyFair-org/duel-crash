@@ -46,13 +46,13 @@ export const OPERATOR_VERIFIER_RUNNER = 'verifier-parity/operator/run-operator-v
 /** Package-relative path → SHA-256 of the exact bytes. */
 export const OPERATOR_VERIFIER_PINS: Readonly<Record<string, string>> = Object.freeze({
   'evidence/verify-tab/duel-verify-tab-crash-2026-09-26.js': 'c699cd5445fb3906614a51fda58d275c9ce1caa5c6402e412dfd20264f05271d',
-  'verifier-parity/operator/run-operator-verifier.cjs':      '1d29adf63a96ee038af7314efe0173590a0dadceda66633bb6b9948253ff22e0',
+  'verifier-parity/operator/run-operator-verifier.cjs':      'a6eaf638684ec6a7050683a9c319550a09a6fd0c952dcd4e4f3a47f707cddd1e',
 });
 
 export const OPERATOR_VERIFIER_PROVENANCE = Object.freeze({
-  copiedBy: 'Paulo',
+  copiedBy: 'the auditor (ProvablyFair.org)',
   copiedOn: '2026-09-26',
-  from: 'pasted by Paulo from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Crash, code panel)',
+  from: 'pasted by the auditor from duel.com Verify tab 2026-09-26 (duel.com → Provably Fair → Verify, game Crash, code panel)',
   savedAs: OPERATOR_VERIFIER_FILE,
   sha256: 'c699cd5445fb3906614a51fda58d275c9ce1caa5c6402e412dfd20264f05271d',
   bytes: 2336,

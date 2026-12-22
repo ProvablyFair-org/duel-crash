@@ -54,7 +54,7 @@ export const RETAIN_ROWS = 1000;
 
 export const RTP_CLAIM_TABLE = path.join(__dirname, '..', 'outputs', 'rtp-claim-table.json');
 /** SHA-256 of the committed table — re-pin with the run that rewrote it (npm run rtp-claim:write). */
-export const RTP_CLAIM_TABLE_SHA256 = 'a80f359c34cd0dab42ea1ecef8ce3f3eebae8b4dfc1e49d95ead8059fea20ca1';
+export const RTP_CLAIM_TABLE_SHA256 = '76cfd7a4c145f77f80f39971797918f31ee570670f13c2f11f357eebda8c6f4b';
 
 const DECADES: Array<[number, number, string]> = ([[101, 200], [200, 1000], [1000, 10000], [10000, 100000], [100000, 1000000], [1000000, 10000001]] as const)
   .map(([lo, hi]) => [lo, hi, `${(lo / 100).toFixed(2)}× – <${(hi / 100).toFixed(2)}×`]);
@@ -83,7 +83,7 @@ export function computeRtpClaim(): RtpClaimResult {
 export function rtpClaimTableText(r: RtpClaimResult): string {
   return rtpClaimTable(r, {
     package: 'duel/crash', game: 'crash',
-    settingSpace: `every 0.01 cash-out target 1.01× – ${RTP_GRID_MAX.toLocaleString('en-US')}× (9,999,900 settings; rows = extremes + house-side rows up to ${RETAIN_ROWS}, buckets = per decade); Duel cashes out every bet at 9,999.999× at most (Duel's statement as relayed by Mike in Slack on 21 October 2026: auto cash-out at 9999.999x), so every target from 10,000.00× up is scored at Duel's stated cap and the 10,000.00× row stands for every higher target`,
+    settingSpace: `every 0.01 cash-out target 1.01× – ${RTP_GRID_MAX.toLocaleString('en-US')}× (9,999,900 settings; rows = extremes + house-side rows up to ${RETAIN_ROWS}, buckets = per decade); Duel cashes out every bet at 9,999.999× at most (Duel's statement to ProvablyFair.org on 21 October 2026: auto cash-out at 9999.999x), so every target from 10,000.00× up is scored at Duel's stated cap and the 10,000.00× row stands for every higher target`,
     rtpMethod: 'exact rational: count(x)·x/2^32 for a target x below the cap, count(CAP)·CAP/2^32 for every target at or above it (CAP = 9,999.999, Duel\'s stated auto-cash-out cap), count by bisection on the per-value map of docs/ALGORITHM.md §2 (tests/steps/crash-model.ts; distribution RTP; the wallet credits the full amount × cashout on the 3 wins looked up, MANIFEST Money Model / DL-1)',
   });
 }
